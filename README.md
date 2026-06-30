@@ -159,7 +159,8 @@ Some key findings from the analysis include:
 ### Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Customer-Shopping-Behavior-Analysis.git
+git clone https://github.com/eshrathaziz/customer-shopping-behavior-analysis-using-powerBI
+
 ```
 
 ### Navigate to the project
@@ -212,8 +213,8 @@ Computer Science Engineering | Aspiring Data Analyst
 
 ### Connect with me
 
-- LinkedIn: *(Add your LinkedIn URL)*
-- GitHub: *(Add your GitHub URL)*
+- LinkedIn:  https://www.linkedin.com/in/eshrath-aziz/ 
+- GitHub: https://github.com/eshrathaziz
 
 ---
 
